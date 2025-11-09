@@ -1,0 +1,35 @@
+{
+  "title": "YouTube Transcript Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "videoUrls": {
+      "title": "YouTube Video URLs",
+      "type": "array",
+      "description": "List of YouTube video URLs to extract transcripts from",
+      "editor": "stringList",
+      "prefill": ["https://www.youtube.com/watch?v=dQw4w9WgXcQ"],
+      "example": ["https://www.youtube.com/watch?v=dQw4w9WgXcQ", "https://youtu.be/dQw4w9WgXcQ"]
+    },
+    "language": {
+      "title": "Preferred Language",
+      "type": "string",
+      "description": "Preferred language code for transcripts (e.g., 'en', 'ru', 'es'). Leave empty for default.",
+      "editor": "textfield",
+      "example": "en"
+    },
+    "includeTimestamps": {
+      "title": "Include Timestamps",
+      "type": "boolean",
+      "description": "Include timestamps with each transcript segment",
+      "default": true
+    },
+    "combineTranscript": {
+      "title": "Combine Transcript",
+      "type": "boolean",
+      "description": "Combine all transcript segments into a single text block",
+      "default": false
+    }
+  },
+  "required": ["videoUrls"]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "youtube-transcript-scraper",
+  "version": "1.0.0",
+  "description": "Apify actor to extract text/transcripts from YouTube videos",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "author": "Apify",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "apify": "^3.0.0",
+    "youtube-transcript": "^1.2.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
